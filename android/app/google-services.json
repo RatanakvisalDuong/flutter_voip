@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42841226644",
+    "project_id": "fluttervoip",
+    "storage_bucket": "fluttervoip.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42841226644:android:c3fd4adb0b0c19a0f86381",
+        "android_client_info": {
+          "package_name": "com.example.testvoip2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUKoWu87sQxnbxt8oKpiUqN7qoad2wCmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
